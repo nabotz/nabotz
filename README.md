@@ -23,7 +23,3 @@
   <a href="https://github.com/nabotz/clayfield"><img src="assets/cards/clayfield.png" width="48%" alt="clayfield: three.js shooter"></a>
   <a href="https://github.com/nabotz/tiny-chess-4k"><img src="assets/cards/tiny-chess-4k.png" width="48%" alt="tiny-chess-4k: 4 kb chess engine"></a>
 </p>
-
-**Usually working with:** TypeScript · Python · three.js / WebGL · Next.js · ComfyUI
-
-**Say hi:** [X @sheluvbil](https://x.com/sheluvbil)

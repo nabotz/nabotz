@@ -7,7 +7,12 @@
   </picture>
 </p>
 
-<p align="center">building stuff</p>
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/hud-job.png">
+    <img src="assets/hud-job.gif" width="96%" alt="A game HUD in purple pixel letters: JOB 5/∞ · BUILDING STUFF, five wanted stars lighting up, objective: keep going, IN SIGHT, and a stage bar filling.">
+  </picture>
+</p>
 
 <p align="center">
   <a href="https://github.com/nabotz/ditbury-loaded"><img src="assets/cards/ditbury-loaded.png" width="48%" alt="ditbury-loaded: open-world crime game"></a>

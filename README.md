@@ -10,6 +10,8 @@
 <p align="center">building stuff</p>
 
 <p align="center">
+  <a href="https://github.com/nabotz/ditbury-loaded"><img src="assets/cards/ditbury-loaded.png" width="48%" alt="ditbury-loaded: open-world crime game"></a>
+  <br>
   <a href="https://github.com/nabotz/asciit"><img src="assets/cards/asciit.png" width="48%" alt="asciit: ascii art editor"></a>
   <a href="https://github.com/nabotz/comfyui-multiview-kit"><img src="assets/cards/comfyui-multiview-kit.png" width="48%" alt="comfyui-multiview-kit: comfyui image-to-3d workflow"></a>
   <br>
